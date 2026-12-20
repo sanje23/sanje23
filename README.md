@@ -13,9 +13,6 @@
 
 - 🚀 **Learning**: Mastering **Full Stack**, and **DSA** one commit at a time.
 - 🤝 **Collaboration**: Open to impactful **Web application projects** solving real-world problems.
-- 📩 **Contact Me**: [rameshsanje23@gmail.com](mailto:rameshsanje23@gmail.com) | [LinkedIn](https://www.linkedin.com/in/sanjeevir23)  
-- ⚡ **Fun fact**: I’m a **lazy investor** but a **hardcore coder** 😎  
-
 ---
 
 <h2>🚀 Tech Stack & Tools</h2>
